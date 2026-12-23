@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pasarratos.game",
+      "sha256_cert_fingerprints": [
+        "D8:6D:54:B8:6B:07:13:29:06:09:8C:46:78:B8:95:EF:52:02:F4:B7:52:AF:44:BC:0F:89:B2:5D:94:1F:71:92",
+        "34:DB:36:2F:1B:46:15:97:84:A0:AA:75:E6:ED:D7:11:B5:57:2F:A6:C0:FD:CE:85:18:12:11:5A:B1:17:B7:28",
+        "A6:35:40:2A:43:69:0A:FB:F9:BE:BB:83:9D:11:37:90:C3:18:AC:1C:90:1B:F6:7E:29:DF:6C:D1:8B:EB:07:C8",
+        "F6:E1:F2:E9:4D:47:AD:9D:04:8C:F0:A3:8D:9A:79:56:1D:2C:54:06:E5:62:CA:04:17:3B:C0:7A:A2:8F:2E:CB"
+      ]
+    }
+  }
+]
